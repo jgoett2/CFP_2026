@@ -99,89 +99,89 @@ with col2:
 
 
 
-#Experimental
-""" df = df.sort_values(["Wins","Pathways_to_First"], ascending=False)
+# """ #Experimental
+# """ df = df.sort_values(["Wins","Pathways_to_First"], ascending=False)
 
-name_detail = df["Name"].unique()[0]
+# name_detail = df["Name"].unique()[0]
 
-scenarios = pd.DataFrame(scenarios)
-
-
-scenarios["Win1"] = scenarios["number"] & 4
+# scenarios = pd.DataFrame(scenarios)
 
 
-def get_status(name_detail, x):
-  if name_detail in x and len(x) == 1:
-    return "win_outright"
-  elif name_detail in x and len(x) > 1:
-    return "tie"
-  else:
-    return "lost"
+# scenarios["Win1"] = scenarios["number"] & 4
 
-scenarios["status"] = scenarios["winners"].map(lambda x: get_status(name_detail, x))
 
-i = len(open_games)-1
-scenarios["teams"] = ""
-for y in open_games.values:
-  number = 2**i
-  scenarios["teams"] += scenarios["number"].map(lambda x: (y[1] + ", <br>") if ((x & number) > 0) else (y[3] + ", <br>"))
-  i -= 1
+# def get_status(name_detail, x):
+#   if name_detail in x and len(x) == 1:
+#     return "win_outright"
+#   elif name_detail in x and len(x) > 1:
+#     return "tie"
+#   else:
+#     return "lost"
+
+# scenarios["status"] = scenarios["winners"].map(lambda x: get_status(name_detail, x))
+
+# i = len(open_games)-1
+# scenarios["teams"] = ""
+# for y in open_games.values:
+#   number = 2**i
+#   scenarios["teams"] += scenarios["number"].map(lambda x: (y[1] + ", <br>") if ((x & number) > 0) else (y[3] + ", <br>"))
+#   i -= 1
   
 
-def count_distance(x, player_binary, losses):
-  result = (player_binary ^ np.uint32(x))
-  distance = 0
-  for i in range(0,len(open_games)):
-    distance += result % 2
-    result = result >> 1
-  return distance + losses
+# def count_distance(x, player_binary, losses):
+#   result = (player_binary ^ np.uint32(x))
+#   distance = 0
+#   for i in range(0,len(open_games)):
+#     distance += result % 2
+#     result = result >> 1
+#   return distance + losses
 
-scenarios["distance"] = scenarios["number"].map(lambda x:count_distance(x, int(df.loc[df.Name==name_detail,"num"]), int(df.loc[df.Name==name_detail,"Losses"])))
+# scenarios["distance"] = scenarios["number"].map(lambda x:count_distance(x, int(df.loc[df.Name==name_detail,"num"]), int(df.loc[df.Name==name_detail,"Losses"])))
 
-for losses in scenarios["distance"].unique():
-  temp_index = 0
-  for i in scenarios[scenarios.distance==losses].index:
-    scenarios.loc[i,"x"] = (temp_index % 3)*0.15 + scenarios.loc[i,"distance"]
-    scenarios.loc[i,"y"] = (temp_index // 3)*0.1 + 0.1
-    temp_index += 1
-
-
-
-  # Create distplot with custom bin_size
-
-fig = px.scatter(scenarios, x="x", y="y", color="status", 
-                 color_discrete_map={"win_outright": 'blue', "tie": "lightblue", "lost":"white"}, 
-                 hover_name="winners",
-                 hover_data={'x':False, # remove species from hover data
-                             'y':False, # customize hover for column of y attribute
-                             'teams':True # add other column, default formatting
-                            },
-                 title="Remaining Scenarios and Respective Winners")
-
-fig.update_layout(hovermode='closest') 
-
-fig.update_traces(marker=dict(size=10, line=dict(width=2, color='black')))
-
-fig.update_layout(
-    xaxis=dict(fixedrange=True),
-    yaxis=dict(fixedrange=True)
-)
+# for losses in scenarios["distance"].unique():
+#   temp_index = 0
+#   for i in scenarios[scenarios.distance==losses].index:
+#     scenarios.loc[i,"x"] = (temp_index % 3)*0.15 + scenarios.loc[i,"distance"]
+#     scenarios.loc[i,"y"] = (temp_index // 3)*0.1 + 0.1
+#     temp_index += 1
 
 
-fig.update_xaxes(title_text=name_detail + " Possible Losses")
-fig.update_xaxes(tickvals=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
 
-#fig.update_yaxes(range=[0,1])
-#fig.update_yaxes(tickvals=[0,1])
-fig.update_yaxes(title_text='')
+#   # Create distplot with custom bin_size
+
+# fig = px.scatter(scenarios, x="x", y="y", color="status", 
+#                  color_discrete_map={"win_outright": 'blue', "tie": "lightblue", "lost":"white"}, 
+#                  hover_name="winners",
+#                  hover_data={'x':False, # remove species from hover data
+#                              'y':False, # customize hover for column of y attribute
+#                              'teams':True # add other column, default formatting
+#                             },
+#                  title="Remaining Scenarios and Respective Winners")
+
+# fig.update_layout(hovermode='closest') 
+
+# fig.update_traces(marker=dict(size=10, line=dict(width=2, color='black')))
+
+# fig.update_layout(
+#     xaxis=dict(fixedrange=True),
+#     yaxis=dict(fixedrange=True)
+# )
+
+
+# fig.update_xaxes(title_text=name_detail + " Possible Losses")
+# fig.update_xaxes(tickvals=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+
+# #fig.update_yaxes(range=[0,1])
+# #fig.update_yaxes(tickvals=[0,1])
+# fig.update_yaxes(title_text='')
 
   
-st.plotly_chart(fig, use_container_width=True)
+# st.plotly_chart(fig, use_container_width=True)
 
 
 
- """
-# end experiment
+#  """
+# # end experiment """
 
 
 
