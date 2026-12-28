@@ -1,19 +1,19 @@
-﻿Game,Team1,Team1_Victory,Team2,Team2_Victory
-CFP_First_Round1,1. Oklahoma (+2),FALSE,2. Alabama,TRUE
-CFP_First_Round2,3. Miami (+4),TRUE,4. Texas A&M,FALSE
-CFP_First_Round3,5. Tulane (+17),FALSE,6. Ole Miss,TRUE
-CFP_First_Round4,7. James Madison (+21),TRUE,8. Oregon,FALSE
-Gator_Bowl,9. Missouri,FALSE,10. Virginia (+8),TRUE
-Military_Bowl,11. Pittsburgh,FALSE,12. East Carolina (+7),TRUE
-Arizona_Bowl,13. Miami-OH (+4),FALSE,14. Fresno State,TRUE
-Pinstripe_Bowl,15. Penn St. (+2),TRUE,16. Clemson,FALSE
-Alamo_Bowl,17. Southern Cal,FALSE,18. TCU (+7),TRUE
-Independence_Bowl,19. Coastal Carolina (+10),TRUE,20. Louisana Tech,FALSE
-Music_City_Bowl,21. Tennessee,FALSE,22. Illinois (+7),TRUE
-Reliaquest_Bowl,23. Vanderbilt,FALSE,24. Iowa (+5),TRUE
-Sun_Bowl,25. Arizona St (+2),FALSE,26. Duke,TRUE
-Citrus_Bowl,27. Michigan (+6),FALSE,28. Texas,TRUE
-Las_Vegas_Bowl,29. Nebraska (+14),FALSE,30. Utah,TRUE
-Armed_Forces_Bowl,31. Texas State,FALSE,32. Rice (+10),FALSE
-Dukes_Mayo_Bowl,33. Mississippi State,FALSE,34. Wake Forest (+3),FALSE
-Liberty_Bowl,35. Navy (+2),FALSE,36. Cincinnati,FALSE
+Game,Team1,Team1_Victory,Team2,Team2_Victory
+CFP FIRST ROUND 1- DEC 18,1. Indiana,FALSE,2. BYU +3,FALSE
+CFP FIRST ROUND 2- DEC 19,3. Iowa +7,FALSE,4. Tennessee,FALSE
+CFP FIRST ROUND 3- DEC 19,5. Texas Tech +7,FALSE,6. Miami,FALSE
+CFP FIRST ROUND 4- DEC 19,7. Boise State +21,FALSE,8. Texas,FALSE
+PINSTRIPE BOWL- DEC 26,9. Virgina,FALSE,10. Northwestern +2,FALSE
+DUKE'S MAYO BOWL-DEC 26,11. UNC,FALSE,12. Illinois +3,FALSE
+FENWAY BOWL- DEC 26,13. Pitt +4,FALSE,14. James Madison,FALSE
+HOLIDAY BOWL- DEC 28,15. Duke +7,FALSE,16. Arizona,FALSE
+MILITARY BOWL-DEC 28,17. Virginia Tech,FALSE,18. Army +3,FALSE
+BIRMINGHAM BOWL- DEC 29,19. East Carolina +13,FALSE,20. South Carolina,FALSE
+POP-TARTS BOWL-DEC 29,21. Clemson +2,FALSE,22. Oklahoma State,FALSE
+ALAMO BOWL- DEC 29,23. Houston +4,FALSE,24. Oregon,FALSE
+GATOR BOWL- DEC 30,25. Louisville +2,FALSE,26. Auburn,FALSE
+MUSIC CITY BOWL!!!- DEC 30,27. Penn State +4,FALSE,28. Kentucky,FALSE
+RELIAQUEST BOWL- DEC 31,29. Florida,FALSE,30. Nebraska +3,FALSE
+SUN BOWL-DEC 31,31. SMU +5,FALSE,32. UCLA,FALSE
+LAS VEGAS BOWL-DEC 31,33. Southern Cal,FALSE,34. Ole Miss +3,FALSE
+KINDER'S CHOCOLATE TEXAS BOWL-DEC 31,35. Baylor +8,FALSE,36. Missouri,FALSE
