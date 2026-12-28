@@ -100,7 +100,7 @@ with col2:
 
 
 #Experimental
-df = df.sort_values(["Wins","Pathways_to_First"], ascending=False)
+""" df = df.sort_values(["Wins","Pathways_to_First"], ascending=False)
 
 name_detail = df["Name"].unique()[0]
 
@@ -180,7 +180,7 @@ st.plotly_chart(fig, use_container_width=True)
 
 
 
-
+ """
 # end experiment
 
 
