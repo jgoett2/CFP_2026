@@ -105,7 +105,6 @@ df = df.sort_values(["Wins","Pathways_to_First"], ascending=False)
 name_detail = df["Name"].unique()[0]
 
 scenarios = pd.DataFrame(scenarios)
-scenarios
 
 scenarios["Win1"] = scenarios["number"] & 4
 
@@ -137,10 +136,29 @@ def count_distance(x, player_binary, losses):
   return distance + losses
 
 #Jeff 2026
+winner_num = (df.loc[df.Name==name_detail, "num"]).iloc[0]
+winner_losses = (df.loc[df.Name==name_detail, "Losses"]).iloc[0]
+
+
+#print("winner_num", winner_num)
+#print(type(winner_num))
+#print(df)
+
+scenarios["distance"] = 0
+#print(scenarios)
+
 for i in scenarios.index:
-  print(i)
-  print(scenarios.loc[i,"number"])
-  scenarios.loc[i,"distance"] = 1
+  #print(i)
+  scenario_num = scenarios.loc[i,"number"]
+  result = winner_num ^ np.uint32(scenario_num)
+  distance = 0
+  for x in range(0,len(open_games)):
+    distance += result % 2
+    result = result // 2
+  #print(type(distance))
+  #print(distance)
+  #scenarios.loc[i,"distance"] = 1
+  scenarios.loc[i,"distance"] = distance + winner_losses
 
 
 #scenarios["distance"] = scenarios["number"].map(lambda x:count_distance(x, int(df.loc[df.Name==name_detail,"num"]), int(df.loc[df.Name==name_detail,"Losses"])))
@@ -183,7 +201,7 @@ fig.update_yaxes(tickvals=[0])
 fig.update_yaxes(title_text='')
 
   
-st.plotly_chart(fig, use_container_width=True)
+st.plotly_chart(fig, width="stretch")
 
 
 
