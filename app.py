@@ -105,7 +105,7 @@ df = df.sort_values(["Wins","Pathways_to_First"], ascending=False)
 name_detail = df["Name"].unique()[0]
 
 scenarios = pd.DataFrame(scenarios)
-
+scenarios
 
 scenarios["Win1"] = scenarios["number"] & 4
 
@@ -136,7 +136,14 @@ def count_distance(x, player_binary, losses):
     result = result >> 1
   return distance + losses
 
-scenarios["distance"] = scenarios["number"].map(lambda x:count_distance(x, int(df.loc[df.Name==name_detail,"num"]), int(df.loc[df.Name==name_detail,"Losses"])))
+#Jeff 2026
+for i in scenarios.index:
+  print(i)
+  print(scenarios.loc[i,"number"])
+  scenarios.loc[i,"distance"] = 1
+
+
+#scenarios["distance"] = scenarios["number"].map(lambda x:count_distance(x, int(df.loc[df.Name==name_detail,"num"]), int(df.loc[df.Name==name_detail,"Losses"])))
 
 for losses in scenarios["distance"].unique():
   temp_index = 0
